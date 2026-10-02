@@ -1,52 +1,218 @@
-<h3 align="center">👋 Hey , I am Ahmed Yasser <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="1px"></h3> 
-
-<h3 align="center">A determined Software Engineer in Sweden <br> Always keen on encountering new challenges </h3>
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmedyasser-gu&label=Profile%20views&color=0e75b6&style=flat&theme=tokyonight" alt="ahmedyasser-gu" /> </p>
-
-- 🌱 I got my **Software Engineering & Management Bachelor Program at Gothenburg University**
-- ☕️ Working at VGCS as Software Engineer
-- 🔭 I’m currently learning more about  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>  <img src="https://img.shields.io/badge/python-%2320232a.svg?style=for-the-badge&logo=python&logoColor=%2361DAFB" alt="Python"/>
-
-- 👨‍💻 Most of my projects are available at my [GitHub](https://github.com/AhmedYasser-gu?tab=repositories), [GitLab](https://git.chalmers.se/users/ahmedya/groups)
-  
-- ✨ HackerRank: [Account](https://www.hackerrank.com/ahmedtaalab9935?hr_r=1)
-
-- 💬 Fluent in **English, Arabic & intermediate in Swedish**
-- 🌝 Balancing out with Football, Chess and Swimming
-
-## 🌐 Socials:
-
-
-<p align="left">
-<a href="https://www.linkedin.com/in/ahmed-yasser-/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/ahmed-yasser-7b6a351b1" height="30" width="40" /></a>  
-<a href="https://instagram.com/ahmed_foox_" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ahmed_foox_" height="30" width="40" /></a>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=190&section=header&text=Ahmed%20Yasser&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn"
+    width="100%"
+    alt="Ahmed Yasser"
+  />
 </p>
 
-<div display="flex">
-  <p>Email : <a href="mailto:ahmedtaalab95@hotmail.com" style="color:#FC6203; font-weight:bold; text-decoration:none;">ahmedtaalab95@hotmail.com</a></p>
-</div>
+<h1 align="center">Full-Stack Software Engineer</h1>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=1600&color=2F81F7&center=true&vCenter=true&width=620&height=55&lines=Web+and+mobile+experiences.;Backend+services+and+reliable+APIs.;Cloud+deployments+and+production+systems.;Data+science+and+machine+learning.;Building+across+the+stack.+Always+learning."
+    width="620"
+    alt="Web and mobile development. Backend services and APIs. Cloud deployments. Data science and machine learning."
+  />
+</p>
+
+<p align="center">
+  Professional Software Engineer at <strong>Volvo Group</strong><br>
+  MSc Applied Data Science · University of Gothenburg<br>
+  Based in Sweden
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-yasser-/">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge"
+      alt="Connect with Ahmed on LinkedIn"
+    />
+  </a>
+  <a href="mailto:ahmedtaalab95@hotmail.com">
+    <img
+      src="https://img.shields.io/badge/Email_me-0F172A?style=for-the-badge"
+      alt="Email Ahmed"
+    />
+  </a>
+</p>
+
+---
+
+## Hi👋
+
+I build across the stack, from web and mobile interfaces to backend
+services and cloud deployments (most of them are private for obvious reasons or under work account). I enjoy understanding how the pieces
+fit together and turning an idea into something people can actually use.
+
+At **Volvo Group**, my experience spans innovation projects and
+Vehicle Data Services. My current role focuses on backend engineering,
+building on my experience with React, Next.js, React Native,
+TypeScript, Java and Spring.
+
+In 2026, I completed my **master's in Applied Data Science** alongside
+working full time. I'm interested in bringing software engineering
+and machine learning together to solve practical problems.
+
+## What I build
+
+📱 **Web & mobile applications**  
+Interfaces, user flows and product features with React, Next.js,
+React Native and TypeScript.
+
+⚙️ **Backend services & APIs**  
+Java and Spring services, vehicle data flows, integrations,
+monitoring and troubleshooting.
+
+☁️ **Software that runs beyond my laptop**  
+Working with AWS, Docker and Kubernetes across development
+and deployment.
+
+🧠 **Data science & machine learning projects**  
+Python experiments, model evaluation and research into how
+large language models handle time-sensitive information.
+
+## My toolkit
+
+### Frontend & mobile
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,figma&perline=7"
+    alt="TypeScript, JavaScript, React, Next.js, HTML, CSS and Figma"
+  />
+</p>
+
+TypeScript · JavaScript · React · Next.js · React Native · HTML · CSS · Figma
+
+### Backend & databases
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=java,spring,nodejs,express,postgres,mongodb&perline=6"
+    alt="Java, Spring, Node.js, Express, PostgreSQL and MongoDB"
+  />
+</p>
+
+Java · Spring · Node.js · Express · PostgreSQL · MongoDB
+
+### Cloud & development tools
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,postman&perline=6"
+    alt="AWS, Docker, Kubernetes, Linux, Git and Postman"
+  />
+</p>
+
+AWS · Docker · Kubernetes · Linux · Git · Postman
+
+### Data science & machine learning
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=3"
+    alt="Python, PyTorch and TensorFlow"
+  />
+</p>
+
+Python · NumPy · pandas · PyTorch · TensorFlow · LLM evaluation
+
+<details>
+  <summary>More technologies I've worked with</summary>
+
+  <br>
+
+  C · C++ · Django · Vue.js · Angular · SQLite · Unity · Arduino
+
+</details>
+
+---
+
+## Education 🎓
+
+<table>
+  <tr>
+    <td>
+      <h3>MSc · Applied Data Science</h3>
+      <strong>University of Gothenburg</strong>
+      <p>2024–2026 · Completed alongside full-time work</p>
+      <p>
+        Studied data science and machine learning, with thesis research
+        on temporal memory in large language models.
+      </p>
+      <details>
+        <summary>About the thesis</summary>
+        <p>
+          <strong>How Far Is Too Far? Temporal Memory Limits in Large Language Models</strong>
+        </p>
+        <p>
+          Co-authored with Franziska Penzkofer. We investigated how
+          language models answer factual questions when the correct
+          answer depends on time.
+        </p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Bachelor's · Software Engineering and Management</h3>
+      <strong>University of Gothenburg</strong>
+      <p>2020–2023</p>
+      <p>
+        Bachelor's thesis on digital twins for verification and
+        validation of cyber-physical systems.
+      </p>
+    </td>
+  </tr>
+</table>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api?username=AhmedYasser-gu&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;theme=github_dark&amp;title_color=60A5FA&amp;icon_color=A78BFA"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=AhmedYasser-gu&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;theme=default&amp;title_color=1D4ED8&amp;icon_color=7C3AED"
+      width="495"
+      alt="Ahmed's GitHub activity statistics"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AhmedYasser-gu&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;theme=github_dark&amp;title_color=60A5FA"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=AhmedYasser-gu&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;theme=default&amp;title_color=1D4ED8"
+      width="420"
+      alt="Language distribution across Ahmed's public repositories"
+    />
+  </picture>
+</p>
 
 
-# 💻 Tech Stack:
-  
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-%231572B6.svg?style=for-the-badge&logo=Ruby&logoColor=red) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-  ![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=Unity&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-6DA55F?style=for-the-badge&logo=WordPress&logoColor=white)
-  ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
- ![Angular](https://img.shields.io/badge/Angular-%230A0FFF.svg?style=for-the-badge&logo=Angular&logoColor=white)
- ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Podman](https://img.shields.io/badge/Podman-%23026AA7.svg?style=for-the-badge&logo=Podman&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Trello](https://img.shields.io/badge/trello-%230A0FFF.svg?style=for-the-badge&logo=trello&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+## Beyond the keyboard
 
-# 📊 GitHub Stats: 
+Usually up for football, chess, swimming, a gym session,
+or exploring somewhere new.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedyasser-gu&theme=tokyonight" alt="ahmedyasser-gu" /></p>
+**Languages:** Arabic and English · Swedish A2, still learning.
 
-![AhmedYasser-gu's GitHub stats](https://github-readme-stats.vercel.app/api?username=AhmedYasser-gu&&include_all_commits=true&count_private=true&show_icons=true&line_height=30&theme=tokyonight)
+Happy to exchange ideas, talk through an engineering problem,
+or hear about something you're building.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedYasser-gu&hide_progress=true&langs_count=6&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmedyasser-gu&theme=tokyonight" alt="ahmedyasser-gu" /></a> </p>
-
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=90&section=footer"
+    width="100%"
+    alt=""
+  />
+</p>
