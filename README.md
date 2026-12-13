@@ -54,6 +54,12 @@ In 2026, I completed my **master's in Applied Data Science** alongside
 working full time. I'm interested in bringing software engineering
 and machine learning together to solve practical problems.
 
+## Engineering case study
+
+**[An invitation that survives a failed page load](https://github.com/AhmedYasser-gu/AhmedYasser-gu/tree/main/case-studies/resilient-invitation)**
+
+When I blocked the main stylesheet in a 320 pixel browser window, the page stretched to 1,140 pixels. I traced the failure, kept the essential details in the original HTML and tested the fix across three browser engines. The case study includes a fictional demo you can try offline.
+
 ## What I build
 
 📱 **Web & mobile applications**  

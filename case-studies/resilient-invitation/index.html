@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive demonstration of an invitation with a usable static fallback.">
+  <title>When the page can’t load | Invitation reliability demo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 100%/1.55 system-ui, sans-serif;
+      color: #242135;
+      background: #f3f0fa;
+      --plum: #342960;
+      --ink: #242135;
+      --muted: #514a64;
+      --line: #c9c1db;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 71rem; margin-inline: auto; padding: clamp(1.25rem, 5vw, 4.5rem); }
+    h1, h2, h3, p, dl, dd, figure { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 400; }
+    h1 { font-size: clamp(2.5rem, 7.5vw, 5.25rem); letter-spacing: -.055em; line-height: 1.03; max-width: 14ch; text-wrap: balance; }
+    .intro { max-width: 54ch; color: var(--muted); margin-block: 1rem 2rem; }
+    .lab {
+      display: grid;
+      grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+      border: 1px solid var(--line);
+      border-radius: .4rem;
+      background: #fcfaff;
+    }
+    .settings { padding: clamp(1rem, 4vw, 2.5rem); min-width: 0; }
+    .settings h2, .result h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); line-height: 1.15; }
+    fieldset { border: 0; margin: 1.25rem 0 0; padding: 0; min-inline-size: 0; }
+    legend { color: var(--muted); margin-bottom: .5rem; }
+    label { display: flex; gap: .7rem; align-items: center; width: fit-content; min-height: 2.75rem; cursor: pointer; }
+    input { accent-color: var(--plum); inline-size: 1.15rem; block-size: 1.15rem; margin: 0; flex: none; }
+    :focus-visible { outline: 3px solid #5b4596; outline-offset: 4px; }
+    .explanation { color: var(--muted); margin-top: 1rem; max-width: 33ch; }
+    .preview {
+      background: #403366;
+      border-radius: 0 .35rem .35rem 0;
+      padding: clamp(.85rem, 4vw, 2.25rem);
+      display: grid;
+      align-items: center;
+    }
+    .invite {
+      color: var(--ink);
+      background: #fffdfc;
+      width: min(100%, 28rem);
+      margin-inline: auto;
+      border-radius: .3rem;
+      padding: clamp(.9rem, 3vw, 1.5rem);
+    }
+    .art {
+      height: clamp(2.75rem, 8vw, 5.5rem);
+      background: radial-gradient(ellipse at 18% 110%, #e1f3eb 0 32%, transparent 33%),
+        radial-gradient(ellipse at 68% 115%, #ae9deb 0 48%, transparent 49%), #e4ddfa;
+      border-radius: .15rem;
+      margin-bottom: 1rem;
+    }
+    .invite h3 { font: 400 clamp(1.45rem, 3vw, 2.15rem)/1.12 Georgia, serif; }
+    dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .4rem .8rem; margin-block: 1rem; }
+    dt { color: var(--muted); }
+    summary { cursor: pointer; width: fit-content; padding-block: .4rem; color: var(--plum); font-weight: 650; }
+    details p { margin-block: .25rem .4rem; }
+    .unavailable { display: none; }
+    .lab:has(#fallback:checked) .online { display: none; }
+    .lab:has(#fallback:checked) .unavailable { display: block; }
+    .result { margin-top: clamp(2rem, 5vw, 3.75rem); max-width: 58ch; }
+    .result > p { color: var(--muted); margin-top: .65rem; }
+    .measure { display: grid; gap: .75rem; margin-top: 1rem; }
+    .measure strong { display: block; font-size: .95rem; font-variant-numeric: tabular-nums; margin-bottom: .25rem; }
+    .bar { width: var(--length); height: .55rem; background: var(--plum); border-radius: 0 .25rem .25rem 0; }
+    .measure div:last-child .bar { background: #49675f; }
+    @media (max-width: 44rem) {
+      .lab { grid-template-columns: minmax(0, 1fr); }
+      .preview { border-radius: 0 0 .35rem .35rem; }
+    }
+    @media (forced-colors: active) {
+      .invite { border: 1px solid CanvasText; }
+      .bar { border: 1px solid CanvasText; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>When the page can’t load</h1>
+    <p class="intro">Try the full page and its fallback. The details you need to get there are available in both. This example uses a fictional event.</p>
+
+    <section class="lab" aria-labelledby="try">
+      <div class="settings">
+        <h2 id="try">Try the invitation</h2>
+        <fieldset>
+          <legend>Simulated load</legend>
+          <label><input id="full" type="radio" name="load" checked> Full page</label>
+          <label><input id="fallback" type="radio" name="load"> Assets unavailable</label>
+        </fieldset>
+        <p class="explanation online">The artwork loads with the invitation.</p>
+        <p class="explanation unavailable">The page serves a small HTML invitation with the time, venue and access information.</p>
+      </div>
+      <div class="preview">
+        <article class="invite" aria-labelledby="event">
+          <div class="art online" aria-hidden="true"></div>
+          <h3 id="event">Open Studio</h3>
+          <dl>
+            <dt>When</dt><dd>Saturday, 2 to 5 p.m.</dd>
+            <dt>Where</dt><dd>Willow Workshop</dd>
+          </dl>
+          <details>
+            <summary>Step-free access</summary>
+            <p>Use the ground-floor entrance next to the courtyard.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section class="result" aria-labelledby="measured">
+      <h2 id="measured">What changed on the real site</h2>
+      <p>Blocking the main stylesheet made the page more than three times wider than a 320 CSS px lab viewport. The fallback now fits the same viewport.</p>
+      <figure class="measure" aria-label="Measured document width with the main stylesheet blocked">
+        <div><strong>Before, 1,140 CSS px</strong><div class="bar" style="--length: 100%" aria-hidden="true"></div></div>
+        <div><strong>After, 320 CSS px</strong><div class="bar" style="--length: 28.07%" aria-hidden="true"></div></div>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
